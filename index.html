@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Study Planner</h1>
+    <p class="subtitle">Organize your courses and tasks</p>
+
+    <div class="task-form">
+      <input type="text" id="sectionInput" placeholder="Enter section / course name">
+      <input type="text" id="taskInput" placeholder="Enter a task">
+
+      <select id="priorityInput">
+        <option value="Low">Low Priority</option>
+        <option value="Medium">Medium Priority</option>
+        <option value="High">High Priority</option>
+      </select>
+
+      <select id="dateTypeInput" onchange="toggleDateInput()">
+        <option value="No Date">No Date</option>
+        <option value="Specific Day">Specific Day</option>
+        <option value="Deadline">Deadline</option>
+      </select>
+
+      <input type="date" id="dateInput" style="display: none;">
+
+      <button onclick="addTask()">Add Task</button>
+    </div>
+
+    <div class="stats">
+      <span id="totalTasks">Total: 0</span>
+      <span id="completedTasks">Completed: 0</span>
+      <span id="pendingTasks">Pending: 0</span>
+      <span id="totalSections">Sections: 0</span>
+    </div>
+
+    <div id="sectionList"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
